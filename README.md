@@ -42,6 +42,10 @@ Run the application:
 streamlit run app.py
 ```
 
+## Dashboard Preview
+
+![Password Strength Analyzer Dashboard](dashboard_collage.webp.png)
+
 ## Disclaimer
 This project is intended for educational purposes. Use only sample passwords for testing. Never enter your real or personal passwords.
 
